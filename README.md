@@ -209,7 +209,7 @@ GPL-3.0（与 Chunky 保持一致）
 - [Chunky](https://github.com/chunky-dev/chunky) — 渲染引擎
 - [LittleTiles](https://github.com/CreativeMD/LittleTiles) — 模组
 - [CreativeCore](https://github.com/CreativeMD/CreativeCore) — LittleTiles 依赖库
-- [Minecraft-Littletiles-Reader](https://github.com/yourusername/Minecraft-Littletiles-Reader) — C++ 参考实现
+- [Minecraft-Littletiles-Reader](https://github.com/Gaksy/Minecraft-Littletiles-Reader) — C++ 参考实现
 
 ## 联系
 
